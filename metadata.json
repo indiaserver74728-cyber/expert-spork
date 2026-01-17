@@ -1,0 +1,5 @@
+{
+  "name": "SJ Battle Clone",
+  "description": "A comprehensive e-sports tournament platform for mobile games like Free Fire, featuring match management, wallet systems with deposit/withdrawals, leaderboards, and a robust admin panel.",
+  "requestFramePermissions": []
+}
